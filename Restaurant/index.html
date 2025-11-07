@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hidu Bistro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="logo">🍴 Hidu Bistro</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#offers">offers</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li> <!-- ✅ Added Reviews -->
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+      <div class="cart-icon">🛒 <span id="cartCount">0</span></div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Welcome to Hidu Bistro</h2>
+      <p>Enjoy Delicious Food Made with Love ❤️</p>
+      <button onclick="bookTable()">Book a Table</button>
+    </div>
+  </section>
+  
+
+  <!-- ================= MENU SECTION ================= -->
+  <section id="menu" class="section">
+    <h2>Our Popular Dishes 🍲</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="c:\Users\Bhavana\Downloads\pasta.jpg" alt="Pasta">
+        <h3>Italian Pasta</h3>
+        <p>Freshly made with herbs and creamy sauce.</p>
+        <button class="add-to-cart" onclick="addToCart('Italian Pasta',this)">Add to Cart</button>
+      </div>
+      <div class="menu-item">
+        <img src="c:\Users\Bhavana\Downloads\burger.jpg" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>Juicy and delicious with melted cheese.</p>
+        <button class="add-to-cart" onclick="addToCart('Cheese Burger',this)">Add to Cart</button>
+      </div>
+      <div class="menu-item">
+        <img src="c:\Users\Bhavana\Downloads\pizza.jpg" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>Classic pizza with mozzarella and basil.</p>
+        <button class="add-to-cart" onclick="addToCart('Margherita Pizza',this)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OFFERS SECTION ================= -->
+<section id="offers" class="section offers">
+  <h2>Special Offers 🎉</h2>
+  <div class="offers-container">
+    <div class="offer-card">
+      <h3>Weekend Combo</h3>
+      <p>Buy 1 Pizza, Get 1 Pasta Free 🍕🍝</p>
+    </div>
+
+    <div class="offer-card">
+      <h3>Happy Hours</h3>
+      <p>Flat 20% Off on Beverages ☕ from 4 PM – 6 PM!</p>
+    </div>
+
+    <div class="offer-card">
+      <h3>Family Feast</h3>
+      <p>Enjoy a 4-course meal for 4 at just ₹999 👨‍👩‍👧‍👦</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="section about">
+    <h2>About Us 🍽️</h2>
+    <p>Welcome to <strong>Hidu Bistro</strong> — a place where passion for food meets a love for people. Established with the dream of creating a cozy corner for food lovers, we bring you dishes made with the freshest ingredients, authentic flavors, and a touch of warmth in every bite.</p>
+    <p>At Hidu Bistro, food is more than just a meal — it’s an experience. Our chefs prepare each dish with care, blending traditional recipes with a modern twist.</p>
+    <p>Our ambiance is designed to make you feel right at home — whether you’re dining with friends, family, or that special someone.</p>
+    <p>So, come and join us at <strong>Hidu Bistro</strong> — where every flavor tells a story, and every guest becomes family. ❤️</p>
+  </section>
+<!-- ================= REVIEWS SECTION ================= -->
+<section id="reviews" class="section reviews">
+  <h2>Customer Reviews ⭐</h2>
+  <div class="review-container">
+    
+    <div class="review">
+      <div class="review-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/219/219986.png" alt="User">
+        <div>
+          <h4>Priya Sharma</h4>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+      <p>"The food was absolutely delicious and the service was amazing!"</p>
+    </div>
+
+    <div class="review">
+      <div class="review-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/219/219969.png" alt="User">
+        <div>
+          <h4>Rahul Mehta</h4>
+          <div class="stars">⭐⭐⭐⭐</div>
+        </div>
+      </div>
+      <p>"A cozy place with tasty dishes. Definitely coming again!"</p>
+    </div>
+
+    <div class="review">
+      <div class="review-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="User">
+        <div>
+          <h4>Anjali Verma</h4>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+      <p>"Best dining experience I’ve had in a long time. Highly recommend!"</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="contact">
+  <h2>Contact Us 📞</h2>
+  <p>We’d love to hear from you! Please fill out the form below 👇</p>
+
+  <div class="contact-container">
+    <section id="contact" class="contact">
+  <p>We’d love to hear from you! Please fill out the form below 👇</p>
+
+  <div class="contact-container">
+    <!-- Contact Form -->
+    <form class="contact-form" name="contact-form">
+      <input type="text" name="Name" placeholder="Your Name" required>
+      <input type="email" name="Email" placeholder="Your Email" required>
+      <input type="text" name="Mobile" placeholder="Your Mobile No" required>
+      <textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Reach Us At 📍</h3>
+      <p><strong>Hidu Bistro Pvt. Ltd.</strong></p>
+      <p>2nd Floor, SN Mall, Gandhi Road, Karimnagar</p>
+      <p><strong>Email:</strong> agriequipconnect@gmail.com</p>
+      <p><strong>Phone:</strong> +91 90145 78935</p>
+      <p><strong>Working Hours:</strong> 10 AM – 11 PM</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Reach Us At 📍</h3>
+      <p><strong>Hidu Bistro Pvt. Ltd.</strong></p>
+      <p>2nd Floor, SN Mall, Gandhi Road, Karimnagar</p>
+      <p><strong>Email:</strong> agriequipconnect@gmail.com</p>
+      <p><strong>Phone:</strong> +91 90145 78935</p>
+      <p><strong>Working Hours:</strong> 10 AM – 11 PM</p>
+    </div>
+  </div>
+</section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>©️ 2025 Hidu Bistro | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

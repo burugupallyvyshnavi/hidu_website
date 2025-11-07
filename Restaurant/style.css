@@ -1,0 +1,561 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+/* Reset margin and apply a common font to all elements */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  scroll-behavior: smooth; /* Enables smooth scrolling for section links */
+}
+
+/* ===========================
+   NAVBAR SECTION
+=========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: rgba(10, 3, 3, 0.95); /* Soft pink-brown tone with slight transparency */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Small shadow for depth */
+}
+
+/* Logo text */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Navbar links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Link styles */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+/* Hover effect on links */
+.nav-links a:hover {
+  color: #ffdfba;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  position: relative; /* Needed so overlay and text can be positioned relative to this section */
+  background-image: url("food.jpg"); /* Background image file */
+  background-size: cover; /* Makes sure image covers entire section */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  height: 100vh; /* Full screen height */
+  
+  /* Centers content (text + button) both vertically and horizontally */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  text-align: center; /* Centers the text */
+  color: white; /* White text looks nice on a dark background */
+}
+
+/* Overlay Effect (dark shade on image for readability) */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* 50% transparent black layer */
+}
+
+/* Content Container (text + button) */
+.hero-content {
+  position: relative; /* Keeps it above the overlay layer */
+  z-index: 1; /* Ensures text and button appear on top of the overlay */
+  text-align: center; /* Center align all content */
+  padding: 100px 20px; /* Adds space inside the hero text area */
+}
+
+/* Hero Main Heading */
+.hero-text h2 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+}
+
+/* Sub-heading / Tagline */
+.hero-text p {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Button Styling */
+button {
+  background-color: #a91818;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Button Hover Effect */
+button:hover {
+  background-color: #ff3b2e;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   MENU SECTION
+=========================== */
+.menu {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff7f2;
+}
+
+.menu h2 {
+  font-size: 2.5rem;
+  color: #e85a4f;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Each food card */
+.menu-item {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  padding: 20px;
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+/* Food image */
+.menu-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Zoom animation on hover */
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+.about {
+  background-color: #eaf1ead8;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: 50px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about h2 {
+  font-size: 2rem;
+  color: #e85a4f;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* ===========================
+   CONTACT SECTION
+=========================== */
+.contact {
+  background-color: #b6bbbf;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contact h2 {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 8px 0;
+}
+
+.contact a {
+  color: #e85a4f;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   FOOTER SECTION
+=========================== */
+footer {
+  background-color: #171414;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 1rem;
+  margin-top: 50px;
+}
+/* ===========================
+   GOOGLE-STYLE REVIEWS SECTION
+=========================== */
+.reviews {
+  background-color: #fff0e6;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: 50px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.reviews h2 {
+  font-size: 2rem;
+  color: #e85a4f;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Review Card Layout */
+.review-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.review {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 270px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+}
+
+.review:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Reviewer Header */
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Reviewer Image */
+.review-header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+/* Reviewer Name */
+.review-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Star Ratings */
+.stars {
+  color: #f4b400; /* Google yellow */
+  font-size: 1.2rem;
+}
+
+/* Review Text */
+.review p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .review-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .review {
+    width: 90%;
+  }
+}
+/* ===========================
+   OFFERS SECTION
+=========================== */
+.offers {
+  background-color: #fff7f0;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.offers h2 {
+  color: #e85a4f;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.offers-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.offer-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.offer-card h3 {
+  color: #a91818;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.offer-card p {
+  color: #333;
+  font-size: 1.1rem;
+}
+/* ===== ADD TO CART BUTTON ===== */
+.add-to-cart {
+  background-color: #e85a4f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #ff3b2e;
+  transform: scale(1.05);
+}
+
+/* ===== CART ICON ===== */
+.cart-icon {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#cartCount {
+  background-color: #ff3b2e;
+  border-radius: 50%;
+  padding: 2px 8px;
+  font-size: 0.9rem;
+  margin-left: 5px;
+}
+/* ===== +1 Animation for Add to Cart ===== */
+.plus-one {
+  position: absolute;
+  color: #ff3b2e;
+  font-weight: bold;
+  animation: floatUp 1s ease-out forwards;
+  margin-left: 10px;
+  font-size: 1.1rem;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+/* Position fix for button parent */
+.add-to-cart {
+  position: relative;
+}
+/* ===========================
+   CONTACT SECTION (Redesigned)
+=========================== */
+.contact {
+  background-color: #fff6f2;
+  padding: 70px 30px;
+  border-radius: 10px;
+  max-width: 1100px;
+  margin: 60px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.contact h2 {
+  color: #c42020;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* ===== Form Section ===== */
+.contact-form {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #f1d3d3;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fff;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #c42020;
+  box-shadow: 0 0 6px rgba(196, 32, 32, 0.3);
+}
+
+/* ===== Send Button ===== */
+.contact-form button {
+  background-color: #a91818;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.contact-form button:hover {
+  background-color: #c82323;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== Contact Info Box ===== */
+.contact-info {
+  flex: 1;
+  min-width: 320px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  line-height: 1.8;
+}
+
+.contact-info h3 {
+  color: #c42020;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.contact-info p {
+  color: #333;
+  font-size: 1rem;
+  margin: 6px 0;
+}
+
+.contact-info strong {
+  color: #111;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-info, .contact-form {
+    width: 100%;
+  }
+}
